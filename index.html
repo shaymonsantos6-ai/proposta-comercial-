@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varelli Consultoria · Proposta comercial</title>
+<meta name="claude:search" content="Proposta comercial interativa da Varelli Consultoria para padarias: site institucional, sistema de comandas digitais com QR Code e painel da cozinha, gestão do Google Meu Negócio e do Instagram com produção audiovisual. Traz uma demonstração clicável do pedido pela mesa até a cozinha e a tabela de investimento. Visual claro em marfim, grafite e dourado champanhe, no estilo de uma apresentação de agência.">
+<meta name="description" content="Proposta comercial da Varelli Consultoria: tecnologia e marketing digital para padarias.">
+<meta name="theme-color" content="#17171a">
+<link rel="icon" href="media/vc.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f6f4f0;--card:#fff;--ink:#17171a;--mute:#5f5c57;--line:#e4dfd6;--gold:#b49a6c;--goldd:#8a7148;--gl:#efe7d8;--dark:#17171a;--dark2:#222226;--dm:#a9a49b;--ok:#3d7a4f;--r:22px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:Outfit,sans-serif;font-weight:500;line-height:1.08;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(38px,5.4vw,66px)}
+h2{font-size:clamp(30px,3.8vw,48px)}
+h3{font-size:22px;letter-spacing:-.01em}
+h4{font-size:17px;font-weight:600;letter-spacing:0}
+p{margin:0}
+.g{color:var(--goldd)}
+.dark .g{color:var(--gold)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:clamp(70px,9vw,120px) 0}
+.tag{display:inline-flex;align-items:center;gap:8px;font:600 13px Inter,sans-serif;color:var(--goldd);background:var(--gl);padding:7px 14px;border-radius:99px;margin-bottom:18px}
+.dark .tag{background:rgba(180,154,108,.14);color:#d9c39a}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:620px;margin-top:18px}
+.dark{background:var(--dark);color:#f3f1ec}
+.dark .lead,.dark p{color:var(--dm)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:99px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:.25s}
+.btn.gold{background:var(--gold);color:#17171a}.btn.gold:hover{background:#c9b185;transform:translateY(-2px)}
+.btn.line{border-color:currentColor;background:none;color:inherit}.btn.line:hover{background:rgba(127,127,127,.1)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.check{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.check li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:15px}
+.check li::before{content:"";width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--gl) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a7148' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/12px no-repeat}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 60px;margin-bottom:clamp(34px,5vw,56px)}
+.head .lead{max-width:460px;margin:0}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(246,244,240,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:22px;height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{width:44px;mix-blend-mode:multiply}
+.brand b{font:600 18px Outfit,sans-serif;display:block;line-height:1.1}
+.brand small{font-size:12px;color:var(--mute)}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{text-decoration:none;font-size:14px;font-weight:500;color:var(--mute);padding:8px 12px;border-radius:99px;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--card);color:var(--ink)}
+header .btn{min-height:42px;padding:0 18px;font-size:14px;white-space:nowrap}
+.brand div{white-space:nowrap}
+@media(max-width:1240px){nav{display:none}}
+@media(max-width:480px){.brand small{display:none}.brand b{font-size:16px}header .btn{padding:0 14px;font-size:13px}}
+
+/* hero */
+.hero{padding:clamp(56px,8vw,100px) 0 clamp(70px,9vw,110px);background:radial-gradient(700px 500px at 85% 20%,rgba(180,154,108,.22),transparent 65%),var(--dark)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,6vw,80px);align-items:center}
+.badge{display:flex;align-items:center;gap:16px;margin-bottom:30px}
+.badge img{width:74px;height:74px;object-fit:contain;background:#fff;border-radius:18px;padding:8px}
+.badge b{font:600 20px Outfit,sans-serif;display:block;color:#fff}
+.badge span{font-size:14px;color:var(--dm)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 34px}
+.meta div{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:10px 16px;font-size:13px;color:var(--dm)}
+.meta b{display:block;color:#fff;font-size:15px;font-weight:600}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+
+/* phone mock */
+.phone{width:min(100%,300px);aspect-ratio:300/610;border-radius:44px;background:#0c0c0e;padding:12px;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 40px 90px rgba(0,0,0,.5);position:relative;justify-self:center}
+.phone::before{content:"";position:absolute;top:22px;left:50%;width:84px;height:24px;border-radius:20px;background:#0c0c0e;transform:translateX(-50%);z-index:2}
+.screen{height:100%;border-radius:34px;overflow:hidden;background:#f7f0e5;color:#2a1d15;display:flex;flex-direction:column;font-size:13px}
+.scr-top{background:#211610;color:#f4ebdd;padding:48px 16px 14px}
+.scr-top b{font:600 16px Outfit,sans-serif;display:block}
+.scr-top span{font-size:12px;color:#e8c578}
+.cats{display:flex;gap:6px;padding:12px 12px 4px;overflow:hidden}
+.cats span{flex:none;padding:5px 10px;border-radius:99px;background:#fff;font-size:11px;font-weight:600}
+.cats span:first-child{background:#211610;color:#f4ebdd}
+.plist{padding:6px 12px;display:grid;gap:8px;flex:1;overflow:auto}
+.prod{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:8px}
+.prod i{width:42px;height:42px;border-radius:10px;background:var(--c);display:block}
+.prod b{display:block;font-size:13px;line-height:1.2}
+.prod small{color:#6f5d4f;font-size:12px}
+.prod button{width:32px;height:32px;border-radius:50%;border:0;background:#c99a3f;color:#1f140d;font:600 18px/1 Inter;cursor:pointer}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:28px;height:28px;font-size:16px}
+.qty button.m{background:#efe3d0}
+.cart{padding:12px;background:#fff;border-top:1px solid #efe3d0}
+.cart button{width:100%;min-height:44px;border:0;border-radius:12px;background:#211610;color:#f4ebdd;font:600 14px Inter;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:0 16px}
+.cart button:disabled{opacity:.45;cursor:default}
+.cart textarea{width:100%;border:1px solid #efe3d0;border-radius:10px;padding:8px;font:16px Inter;resize:none;height:38px;margin-bottom:8px;background:#fdfaf5}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.pil{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:12px;text-decoration:none;transition:.25s}
+.pil:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(23,23,26,.08);border-color:var(--gold)}
+.pil .ic{width:50px;height:50px;border-radius:14px;background:var(--dark);color:var(--gold);display:grid;place-items:center}
+.pil p{font-size:15px;color:var(--mute);flex:1}
+.pil .pr{font:600 15px Inter;padding-top:14px;border-top:1px solid var(--line)}
+.pil .pr small{font-weight:400;color:var(--mute)}
+@media(max-width:1000px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pillars{grid-template-columns:1fr}}
+
+/* site section */
+.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,80px);align-items:center}
+.devices{position:relative;padding-bottom:40px}
+.laptop{background:#1c1c1f;border-radius:16px 16px 0 0;padding:10px 10px 0;box-shadow:0 30px 70px rgba(23,23,26,.2)}
+.laptop img{border-radius:6px 6px 0 0;aspect-ratio:1100/688;object-fit:cover;object-position:top}
+.base{height:14px;background:linear-gradient(#d8d4cd,#b9b4ab);border-radius:0 0 14px 14px;margin:0 -4%}
+.mini{position:absolute;right:-2%;bottom:0;width:26%;border-radius:22px;background:#0c0c0e;padding:6px;box-shadow:0 20px 50px rgba(23,23,26,.35)}
+.mini img{border-radius:17px}
+.cap{font-size:13px;color:var(--mute);margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:14px}
+.price-note{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:var(--dark);color:#fff;border-radius:18px;padding:18px 22px}
+.price-note s{color:var(--dm)}
+.price-note b{font:600 22px Outfit;color:var(--gold)}
+.price-note span{font-size:14px;color:var(--dm)}
+.sec{margin-top:26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+@media(max-width:520px){.sec{grid-template-columns:1fr}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:56px;counter-reset:s}
+.step{position:relative;padding:20px 18px;background:var(--dark2);border-radius:18px;border:1px solid rgba(255,255,255,.07)}
+.step .n{width:34px;height:34px;border-radius:50%;background:var(--gold);color:#17171a;display:grid;place-items:center;font:600 15px Outfit;margin-bottom:14px}
+.step h4{color:#fff;margin-bottom:6px}
+.step p{font-size:14px;line-height:1.5}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.demo{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,50px);align-items:start;background:var(--dark2);border-radius:28px;padding:clamp(20px,4vw,44px);border:1px solid rgba(255,255,255,.07)}
+.demo-h{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+.demo-h h3{color:#fff}
+.demo-h p{font-size:14px}
+.kitchen{display:grid;gap:16px}
+.kbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center}
+.kbar b{color:#fff;font:600 18px Outfit}
+.kbar span{font-size:13px;color:var(--dm)}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.col{background:#1a1a1d;border-radius:16px;padding:12px;min-height:240px}
+.col h5{margin:0 0 10px;font:600 13px Inter;color:var(--dm);display:flex;justify-content:space-between}
+.col h5 i{font-style:normal;background:rgba(255,255,255,.08);border-radius:99px;padding:0 8px}
+.ord{background:#fff;color:var(--ink);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:13px;cursor:pointer;border:0;width:100%;text-align:left;font-family:Inter;animation:pop .35s both;display:block}
+.ord:hover{box-shadow:0 0 0 2px var(--gold)}
+.ord b{display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px}
+.ord b small{font-weight:400;color:var(--mute)}
+.ord ul{margin:0;padding-left:16px;color:var(--mute)}
+.ord em{display:block;font-style:normal;color:#a0522d;margin-top:4px}
+.ord .nx{display:block;margin-top:8px;font-size:12px;font-weight:600;color:var(--goldd)}
+@keyframes pop{from{opacity:0;transform:scale(.94)}}
+.tab{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;background:#1a1a1d;border-radius:16px;padding:14px 18px;font-size:14px;color:var(--dm)}
+.tab b{color:#fff}
+.hint{font-size:13px;color:var(--dm)}
+@media(max-width:1000px){.demo{grid-template-columns:1fr}.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.col{min-height:120px}}
+
+/* features 3 */
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,32px)}
+.box .ic{width:50px;height:50px;border-radius:14px;background:var(--gl);color:var(--goldd);display:grid;place-items:center;margin-bottom:18px}
+.box h3{margin-bottom:8px}
+.box>p{color:var(--mute);font-size:15px;margin-bottom:20px}
+.why{margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(20px,4vw,50px);align-items:center;background:var(--dark);color:#fff;border-radius:var(--r);padding:clamp(24px,4vw,44px)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.flow span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:10px 14px;font-size:14px;color:#fff}
+.flow i{color:var(--gold);font-style:normal}
+@media(max-width:1000px){.three{grid-template-columns:1fr}.why{grid-template-columns:1fr}}
+
+/* google */
+.gcard{background:var(--card);border-radius:24px;border:1px solid var(--line);box-shadow:0 30px 70px rgba(23,23,26,.1);overflow:hidden;max-width:460px;justify-self:center;width:100%}
+.gcard .ph{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:3px;height:200px}
+.gcard .ph div{background:center/cover}
+.gcard .ph div:first-child{grid-row:span 2}
+.gcard .bd{padding:20px 22px 24px}
+.gcard h4{font-size:22px;font-family:Outfit;font-weight:500}
+.gcard .sub{font-size:14px;color:var(--mute);margin:4px 0 14px}
+.gcard .sub b{color:var(--ok);font-weight:600}
+.gbtns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.gbtns span{display:grid;justify-items:center;gap:6px;font-size:12px;color:#1a5fb4}
+.gbtns span i{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
+.gbtns svg{width:18px;height:18px}
+.post{background:var(--bg);border-radius:14px;padding:12px 14px;font-size:14px}
+.post small{display:block;color:var(--mute);font-size:12px}
+
+/* instagram */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:40px}
+.num{border-radius:var(--r);padding:24px;background:var(--dark2);border:1px solid rgba(255,255,255,.07)}
+.num b{display:block;font:500 clamp(38px,5vw,56px)/1 Outfit;color:var(--gold);margin-bottom:10px}
+.num span{color:#fff;font-weight:500}
+.num p{font-size:14px;margin-top:4px}
+.ig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.ig .box{background:var(--dark2);border-color:rgba(255,255,255,.07)}
+.ig .box h3{color:#fff}
+.ig .check li{color:#e7e3dc}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:6px}
+.cal b{font:600 11px Inter;color:var(--dm);text-align:center}
+.cal span{aspect-ratio:1;border-radius:8px;background:rgba(255,255,255,.05);display:grid;place-items:center;font-size:12px;color:var(--dm)}
+.cal span.v{background:var(--gold);color:#17171a;font-weight:600}
+.cal span.r{box-shadow:inset 0 0 0 1.5px rgba(180,154,108,.6);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;font-size:13px;color:var(--dm)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px}
+@media(max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.ig{grid-template-columns:1fr}}
+
+/* pricing */
+.pricing{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px;align-items:start}
+.pack{background:var(--dark);color:#fff;border-radius:28px;padding:clamp(24px,4vw,44px);position:relative;overflow:hidden}
+.pack::after{content:"";position:absolute;right:-120px;top:-120px;width:320px;height:320px;border-radius:50%;background:radial-gradient(rgba(180,154,108,.35),transparent 70%)}
+.pack .tag{background:var(--gold);color:#17171a}
+.rows{margin:22px 0;display:grid}
+.row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px;color:#e7e3dc}
+.row b{font-weight:600;color:#fff;white-space:nowrap}
+.row.sub{color:var(--dm)}
+.row .free{color:var(--gold)}
+.row s{color:var(--dm);font-weight:400;margin-right:8px}
+.total{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px;margin-top:8px}
+.total span{color:var(--dm);font-size:14px}
+.total b{font:500 clamp(40px,5vw,58px)/1 Outfit;color:var(--gold)}
+.total b small{font-size:18px;color:var(--dm)}
+.save{margin-top:22px;background:rgba(180,154,108,.12);border:1px solid rgba(180,154,108,.3);border-radius:14px;padding:14px 16px;font-size:14px;color:#e7e3dc}
+.indiv{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,4vw,40px)}
+.indiv h3{margin-bottom:6px}
+.indiv>p{color:var(--mute);font-size:15px}
+.indiv .row{color:var(--ink);border-color:var(--line)}
+.indiv .row b{color:var(--ink)}
+.ads{margin-top:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;background:var(--gl);border-radius:var(--r);padding:clamp(22px,3vw,32px)}
+.ads .ic{width:50px;height:50px;border-radius:14px;background:var(--dark);color:var(--gold);display:grid;place-items:center}
+.ads p{color:var(--mute);font-size:15px;margin-top:6px}
+.ads ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.ads li{background:#fff;border-radius:99px;padding:6px 14px;font-size:14px}
+@media(max-width:900px){.pricing{grid-template-columns:1fr}}
+
+/* perks */
+.perks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:-34px 0 56px}
+.perks div{display:flex;gap:12px;align-items:center;padding:16px 18px;border-radius:16px;background:rgba(180,154,108,.1);border:1px solid rgba(180,154,108,.25);color:#f3f1ec;font-size:14px;font-weight:500}
+.perks svg{color:var(--gold)}
+@media(max-width:1000px){.perks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.perks{grid-template-columns:1fr}}
+/* vs */
+.vs{border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.vh,.vr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.vh span{padding:14px 22px;font:600 14px Inter}
+.vh span:first-child{background:#f1eeea;color:var(--mute)}
+.vh span:last-child{background:var(--dark);color:var(--gold)}
+.vr>div{padding:18px 22px;border-top:1px solid var(--line);font-size:15px;display:flex;gap:12px;align-items:flex-start}
+.vr>div:first-child{background:#faf9f7;color:var(--mute)}
+.vr>div:last-child{background:#fff}
+.vr b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
+.vr .x,.vr .v{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;margin-top:2px}
+.vr .x{background:#f3dcd6;color:#a0442d}.vr .v{background:#dcebdf;color:var(--ok)}
+@media(max-width:700px){.vh{display:none}.vr{grid-template-columns:1fr}.vr>div:last-child{border-top:0;padding-top:0}.vr{border-top:1px solid var(--line)}.vr>div:first-child{border-top:0}}
+/* roi */
+.roi{margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,50px);background:var(--bg);border-radius:var(--r);padding:clamp(22px,4vw,44px);align-items:center}
+.inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.inputs label{font-size:14px;font-weight:500;display:grid;gap:8px}
+.inp{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 14px;min-height:50px}
+.inp:focus-within{border-color:var(--gold);box-shadow:0 0 0 3px var(--gl)}
+.inp i{font-style:normal;color:var(--mute)}
+.inp input{border:0;outline:0;background:none;font:600 18px Inter;width:100%;padding:0 8px;color:var(--ink)}
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.res>div{background:#fff;border-radius:18px;padding:20px}
+.res b{display:block;font:500 28px Outfit;color:var(--ink)}
+.res span{font-size:14px;color:var(--mute)}
+.res .big{grid-column:1/-1;background:var(--dark)}
+.res .big b{font-size:clamp(48px,6vw,68px);line-height:1;color:var(--gold);margin-bottom:6px}
+.res .big span{color:#e7e3dc;font-size:16px}
+.note2{grid-column:1/-1;font-size:13px;color:var(--mute)}
+@media(max-width:900px){.roi{grid-template-columns:1fr}}
+@media(max-width:420px){.inputs{grid-template-columns:1fr}}
+/* comparativo */
+.cmp-k{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:18px}
+.ck{background:var(--dark2);border:1px solid rgba(255,255,255,.07);border-radius:var(--r);padding:24px}
+.ck h4{color:#fff;margin-bottom:14px}
+.ck .mk{font-size:14px;color:var(--dm)}
+.ck .mk s{color:#d08a7a;font-size:18px;font-weight:600;margin-left:6px}
+.ck .vr2{display:block;font:500 clamp(30px,3.6vw,42px)/1.1 Outfit;color:var(--gold);margin:8px 0 12px}
+.ck .sv{display:inline-block;background:rgba(61,122,79,.18);color:#8fd0a2;font-size:13px;font-weight:600;padding:5px 12px;border-radius:99px}
+.cmp{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px}
+.cmp-bars,.cmp-t{background:var(--dark2);border:1px solid rgba(255,255,255,.07);border-radius:var(--r);padding:clamp(22px,3vw,32px)}
+.bar{margin-bottom:22px}
+.bar div{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--dm);margin-bottom:8px}
+.bar div b{color:#fff;font-size:18px;font-family:Outfit;font-weight:500}
+.bar i{display:block;height:18px;border-radius:99px;background:#5a4a46;width:var(--w);transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.bar.us i{background:linear-gradient(90deg,#8a7148,var(--gold))}
+.save2{margin-top:6px;padding:16px 18px;border-radius:14px;background:rgba(180,154,108,.12);border:1px solid rgba(180,154,108,.3);color:#e7e3dc;font-size:15px}
+.save2 b{color:var(--gold);font:500 26px Outfit;display:block}
+.ct-h,.ct-r{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center}
+.ct-h{font-size:13px;font-weight:600;color:var(--dm);padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.12)}
+.ct-h span:last-child{color:var(--gold)}
+.ct-r{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:14px;color:#e7e3dc}
+.ct-r span:nth-child(2){color:var(--dm)}
+.ct-r span:last-child{color:#fff;font-weight:600}
+.ct-r.z span:last-child{color:#8fd0a2}
+.ct-r.t{border:0;font-weight:600}.ct-r.t span:first-child{color:#fff}
+.ct-r small{display:block;font-size:12px;color:var(--dm);font-weight:400}
+@media(max-width:900px){.cmp-k{grid-template-columns:1fr}.cmp{grid-template-columns:1fr}}
+@media(max-width:480px){.ct-h,.ct-r{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);font-size:13px}}
+/* conditions */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:900px){.two{grid-template-columns:1fr}}
+.sign{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:40px}
+.sign div{border-top:1px solid var(--ink);padding-top:10px;font-size:14px;color:var(--mute)}
+.sign b{display:block;color:var(--ink);font-size:15px}
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px}
+.fields div{border-bottom:1px solid var(--line);padding:22px 0 6px;font-size:13px;color:var(--mute)}
+@media(max-width:700px){.sign,.fields{grid-template-columns:1fr}}
+
+footer{background:var(--dark);color:var(--dm);padding:44px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+footer .badge{margin:0}
+footer .badge img{width:56px;height:56px}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media print{header,.cta,.hint{display:none}.rv{opacity:1;transform:none}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="media/vc.jpg" alt=""><div><b>Varelli Consultoria</b><small>Tecnologia e marketing</small></div></a>
+    <nav id="nav"><a href="#solucoes">Soluções</a><a href="#site">Site</a><a href="#comandas">Comandas</a><a href="#gestao">Gestão e segurança</a><a href="#google">Google</a><a href="#instagram">Instagram</a><a href="#retorno">Por que investir</a><a href="#comparativo">Comparativo</a><a href="#investimento">Investimento</a><a href="#aceite">Aceite</a></nav>
+    <a class="btn gold" href="#investimento">Ver investimento</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero dark">
+  <div class="wrap">
+    <div class="rv">
+      <div class="badge"><img src="media/vc.jpg" alt="Logo Varelli Consultoria"><div><b>Varelli Consultoria</b><span>Proposta comercial</span></div></div>
+      <h1>Tecnologia e marketing para a sua padaria <span class="g">atender melhor e vender mais</span></h1>
+      <p class="lead">Uma estrutura completa e integrada: site próprio, pedidos pelo celular direto para a cozinha, presença forte no Google e um Instagram que desperta vontade de visitar a padaria.</p>
+      <div class="meta">
+        <div>Preparada para<b>Pão do Jardim</b></div>
+        <div>Segmento<b>Panificadora e restaurante</b></div>
+        <div>Data<b id="today">14/12/2026</b></div>
+      </div>
+      <div class="cta"><a class="btn gold" href="#comandas">Ver como funciona</a><a class="btn line" href="#investimento">Investimento</a></div>
+    </div>
+    <div class="phone rv" aria-label="Exemplo do cardápio digital no celular">
+      <div class="screen">
+        <div class="scr-top"><span>Mesa 07 · via Comandaí</span><b>Pão do Jardim</b></div>
+        <div class="cats"><span>Padaria</span><span>Salgados</span><span>Doces</span><span>Bebidas</span></div>
+        <div class="plist">
+          <div class="prod"><i style="--c:#e3b66c"></i><div><b>Pão de queijo</b><small>Porção com 6</small></div><button tabindex="-1">+</button></div>
+          <div class="prod"><i style="--c:#c98a4b"></i><div><b>Folhado de carne</b><small>Assado na hora</small></div><button tabindex="-1">+</button></div>
+          <div class="prod"><i style="--c:#f0c95c"></i><div><b>Torta de maracujá</b><small>Fatia</small></div><button tabindex="-1">+</button></div>
+          <div class="prod"><i style="--c:#7b4a2e"></i><div><b>Cappuccino</b><small>Com canela</small></div><button tabindex="-1">+</button></div>
+        </div>
+        <div class="cart"><button tabindex="-1">Enviar pedido para a cozinha <span>→</span></button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="solucoes">
+  <div class="wrap">
+    <div class="head rv">
+      <div><div class="tag">A solução</div><h2>Quatro pilares que <span class="g">trabalham juntos</span></h2></div>
+      <p class="lead">Não é só um site ou só redes sociais. É uma estrutura integrada que conecta a padaria aos clientes e moderniza o dia a dia do atendimento.</p>
+    </div>
+    <div class="pillars" id="pillars"></div>
+  </div>
+</section>
+
+<section id="site" style="background:var(--card);border-block:1px solid var(--line)">
+  <div class="wrap split">
+    <div class="rv">
+      <div class="tag">Pilar 1 · Site institucional</div>
+      <h2>Sua padaria com <span class="g">endereço próprio</span> na internet</h2>
+      <p class="lead">Um site exclusivo com a identidade da padaria, fácil de navegar e perfeito no computador, no tablet e no celular. É o canal oficial para apresentar a casa, os produtos e facilitar o contato.</p>
+      <div class="chips" id="sitechips"></div>
+      <div class="price-note"><s>R$ 2.500,00</s><b>Grátis</b><span>no pacote completo · hospedagem e manutenção por conta da Varelli</span></div>
+    </div>
+    <div class="rv">
+      <div class="devices">
+        <div class="laptop"><img src="media/site-desktop.jpg" alt="Prévia do site da Pão do Jardim no computador"></div>
+        <div class="base"></div>
+        <div class="mini"><img src="media/site-mobile.jpg" alt="Prévia do site no celular"></div>
+      </div>
+      <p class="cap">Prévia real: o site que já preparamos para a Pão do Jardim.</p>
+      <ul class="check sec" id="secure"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="comandas">
+  <div class="wrap">
+    <div class="head rv">
+      <div><div class="tag">Pilar 2 · Comandas digitais · App Comandaí</div><h2>Do QR Code da mesa <span class="g">direto para a cozinha</span></h2></div>
+      <p class="lead">Com o app <b style="color:#fff">Comandaí</b>, o cliente faz o pedido pelo celular, a cozinha recebe na hora e a comanda da mesa é atualizada sozinha. Menos anotação à mão, menos erro, atendimento mais rápido.</p>
+    </div>
+    <div class="steps" id="steps"></div>
+    <div class="perks rv" id="perks"></div>
+
+    <div class="demo rv" id="demo">
+      <div class="demo-h"><h3>Experimente agora</h3><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn gold" href="simulador.html" style="min-height:44px">Abrir simulador completo</a><a class="btn line" href="https://comandaifood.com.br/" style="min-height:44px">Conhecer o sistema Comandaí ↗</a></div><p style="flex-basis:100%">Adicione itens no celular, envie o pedido e clique nos cartões da cozinha para avançar o status.</p></div>
+      <div class="phone">
+        <div class="screen">
+          <div class="scr-top"><span id="mesaLbl">Mesa 07 · via Comandaí</span><b>Pão do Jardim</b></div>
+          <div class="plist" id="dmenu"></div>
+          <div class="cart"><textarea id="obs" placeholder="Observação (ex.: sem cebola)" aria-label="Observação do pedido"></textarea><button id="send" disabled><span>Enviar pedido</span><span id="ctotal">R$ 0,00</span></button></div>
+        </div>
+      </div>
+      <div class="kitchen">
+        <div class="kbar"><b>Painel da cozinha · Comandaí</b><span id="clock"></span></div>
+        <div class="cols" id="cols"></div>
+        <div class="tab"><span>Comanda da <b>Mesa 07</b></span><span>Itens: <b id="titems">0</b></span><span>Total acumulado: <b id="tsum">R$ 0,00</b></span></div>
+        <p class="hint">Demonstração com produtos e valores ilustrativos. No sistema real, o cardápio e os preços são cadastrados pela padaria.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gestao">
+  <div class="wrap">
+    <div class="head rv">
+      <div><div class="tag">Gestão, dados e segurança</div><h2>Tudo sob controle, <span class="g">em um só lugar</span></h2></div>
+      <p class="lead">Por trás das comandas existe uma plataforma profissional, com painel administrativo, banco de dados estruturado e proteção das informações.</p>
+    </div>
+    <div class="three" id="three"></div>
+    <div class="why rv">
+      <div><h3 style="color:#fff">Por que o banco de dados é importante?</h3><p style="margin-top:12px">Imagine vários clientes pedindo ao mesmo tempo. O sistema identifica cada mesa, registra os produtos certos, envia à cozinha e mantém tudo organizado, sem depender de papel.</p></div>
+      <div class="flow"><span>Mesa 03 pede</span><i>→</i><span>Mesa 07 pede</span><i>→</i><span>Mesa 12 pede</span><i>→</i><span>Banco de dados registra</span><i>→</i><span>Cozinha recebe em ordem</span><i>→</i><span>Comandas fecham certinho</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="google" style="background:var(--card);border-block:1px solid var(--line)">
+  <div class="wrap split">
+    <div class="rv">
+      <div class="tag">Pilar 3 · Google Meu Negócio</div>
+      <h2>Ser encontrada por quem <span class="g">está por perto</span></h2>
+      <p class="lead">Quando alguém pesquisa “padaria perto de mim”, o perfil no Google e no Maps é a primeira impressão. Nós cuidamos dele todos os meses.</p>
+      <ul class="check" style="margin-top:26px" id="glist"></ul>
+    </div>
+    <div class="gcard rv" aria-label="Ilustração de um perfil no Google">
+      <div class="ph"><div style="background-image:url(media/site-desktop.jpg);background-position:80% 30%"></div><div style="background:#e8c578"></div><div style="background:#211610"></div></div>
+      <div class="bd">
+        <h4>Pão do Jardim</h4>
+        <p class="sub">Padaria e restaurante · <b>Aberto</b></p>
+        <div class="gbtns">
+          <span><i><svg class="i" viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2-8z"/></svg></i>Rotas</span>
+          <span><i><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i>Ligar</span>
+          <span><i><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i>Site</span>
+          <span><i><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></i>Salvar</span>
+        </div>
+        <div class="post"><small>Novidade publicada pela agência</small>Torta de maracujá fresquinha hoje no balcão!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="instagram">
+  <div class="wrap">
+    <div class="head rv">
+      <div><div class="tag">Pilar 4 · Instagram e audiovisual</div><h2>Conteúdo que dá <span class="g">vontade de ir à padaria</span></h2></div>
+      <p class="lead">Não é só postar fotos. É comunicação estratégica, com a nossa equipe gravando presencialmente na padaria todas as semanas.</p>
+    </div>
+    <div class="nums" id="nums"></div>
+    <div class="ig">
+      <div class="box rv"><h3>O que vamos mostrar</h3><p style="margin:8px 0 20px">Planejamento mensal de conteúdo, com acompanhamento de desempenho.</p><ul class="check" id="iglist"></ul></div>
+      <div class="box rv"><h3>Um mês de trabalho</h3><p style="margin:8px 0 14px">Exemplo de calendário com as visitas de gravação e os Reels publicados.</p><div class="cal" id="cal"></div>
+        <div class="legend"><span><i style="background:var(--gold)"></i>Visita de gravação</span><span><i style="box-shadow:inset 0 0 0 1.5px rgba(180,154,108,.7)"></i>Reels publicado</span><span>Stories todos os dias</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="retorno" style="background:var(--card);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head rv">
+      <div><div class="tag">Por que investir</div><h2>O que muda na padaria <span class="g">a partir do primeiro mês</span></h2></div>
+      <p class="lead">Cada serviço resolve um problema real do dia a dia. Veja o antes e o depois.</p>
+    </div>
+    <div class="vs rv"><div class="vh"><span>Hoje, sem a estrutura</span><span>Com a Varelli</span></div><div id="vs"></div></div>
+    <div class="roi rv">
+      <div>
+        <div class="tag">Faça a conta</div>
+        <h3 style="font-size:clamp(24px,3vw,34px)">Quanto custa por dia?</h3>
+        <p class="lead" style="font-size:16px">O pacote completo sai por cerca de <b style="color:var(--ink)">R$ 123 por dia</b>. Ajuste o ticket médio e a margem da padaria para ver quantos clientes a mais por dia pagam o investimento.</p>
+        <div class="inputs">
+          <label>Ticket médio por cliente<span class="inp"><i>R$</i><input id="tk" type="number" inputmode="decimal" min="1" step="0.5" value="30"></span></label>
+          <label>Margem de lucro<span class="inp"><input id="mg" type="number" inputmode="decimal" min="1" max="100" step="1" value="35"><i>%</i></span></label>
+        </div>
+      </div>
+      <div class="res">
+        <div><b id="rDay">R$ 123,23</b><span>investimento por dia</span></div>
+        <div><b id="rProfit">R$ 10,50</b><span>lucro por cliente</span></div>
+        <div class="big"><b id="rCli">12</b><span>clientes a mais por dia pagam todo o pacote</span></div>
+        <p class="note2">Conta simples, só para referência: R$ 3.697,00 ÷ 30 dias ÷ lucro por cliente. Não é promessa de resultado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="comparativo">
+  <div class="wrap">
+    <div class="head rv">
+      <div><div class="tag">Comparativo</div><h2>Preço de mercado x <span class="g">preço Varelli</span></h2></div>
+      <p class="lead">O mesmo escopo, com site, comandas, Google e Instagram. No mercado, você paga implantação. Com a Varelli, a implantação é zero.</p>
+    </div>
+    <div class="cmp-k" id="cmpk"></div>
+    <div class="cmp rv">
+      <div class="cmp-bars"><h3 style="color:#fff">Primeiro mês</h3><p style="margin:6px 0 22px">Implantação mais a primeira mensalidade.</p><div id="bars"></div></div>
+      <div class="cmp-t"><div class="ct-h"><span>Serviço</span><span>Mercado</span><span>Varelli</span></div><div id="cmpt"></div></div>
+    </div>
+    <p class="hint" style="margin-top:16px">Preço de mercado: referência de uma proposta típica para o mesmo escopo. Os valores variam conforme escopo, deslocamento, integrações e impostos. Anúncios pagos, taxas de pagamento e equipamentos não estão incluídos em nenhum dos dois.</p>
+  </div>
+</section>
+
+<section id="investimento">
+  <div class="wrap">
+    <div class="head rv">
+      <div><div class="tag">Investimento</div><h2>Pacote completo, <span class="g">com o site de bônus</span></h2></div>
+      <p class="lead">Ao contratar toda a estrutura, o desenvolvimento do site sai gratuito. Valores mensais, por serviços profissionais, ferramentas e suporte.</p>
+    </div>
+    <div class="pricing">
+      <div class="pack rv">
+        <div class="tag">Recomendado · Tecnologia + Marketing</div>
+        <h3 style="color:#fff;font-size:28px">Pacote completo</h3>
+        <div class="rows" id="packrows"></div>
+        <div class="total"><span>Investimento mensal total</span><b>R$ 3.697,00<small>/mês</small></b></div>
+        <div class="save">Bônus exclusivo: economia de <b style="color:var(--gold)">R$ 2.500,00</b> no desenvolvimento do site, e a hospedagem fica por conta da Varelli, válida enquanto o pacote completo estiver ativo, conforme contrato.</div>
+      </div>
+      <div class="indiv rv">
+        <h3>Serviços individuais</h3>
+        <p>Para contratar só alguns serviços, valem os valores abaixo.</p>
+        <div class="rows" id="indrows"></div>
+      </div>
+    </div>
+    <div class="ads rv">
+      <span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h3l6 5V5L7 10H4a1 1 0 0 0-1 1zM17 8a5 5 0 0 1 0 8"/></svg></span>
+      <div><h3>Anúncios pagos não estão incluídos, e a decisão é sempre sua</h3>
+      <p>A mensalidade cobre apenas os serviços da agência. Se quiser anunciar, você decide se, quanto, quando e quais campanhas, e paga direto às plataformas. Não há valor mínimo obrigatório, e os serviços orgânicos seguem normalmente sem anúncios.</p>
+      <ul><li>Impulsionamentos</li><li>Instagram e Facebook Ads</li><li>Google Ads</li><li>Outras plataformas</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--card);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head rv"><div><div class="tag">Parceria</div><h2>Nosso compromisso e <span class="g">as condições</span></h2></div></div>
+    <div class="two">
+      <div class="box rv" style="background:var(--bg)"><h3 style="margin-bottom:18px">Com a Varelli, sua padaria terá</h3><ul class="check" id="commit"></ul></div>
+      <div class="box rv" style="background:var(--bg)"><h3 style="margin-bottom:18px">Condições gerais</h3><ul class="check" id="cond"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="aceite">
+  <div class="wrap">
+    <div class="rv" style="max-width:860px">
+      <div class="tag">Aceite da proposta</div>
+      <h2>Vamos começar?</h2>
+      <p class="lead">Declaramos que recebemos e compreendemos a proposta comercial apresentada, incluindo os serviços, funcionalidades, condições e valores descritos.</p>
+      <div class="fields"><div>Razão social</div><div>CNPJ</div><div>Data</div></div>
+      <div class="sign"><div><b>Contratante</b>Pão do Jardim</div><div><b>Varelli Consultoria</b>Responsável</div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="badge"><img src="media/vc.jpg" alt=""><div><b>Varelli Consultoria</b><span>Tecnologia e marketing digital</span></div></div>
+    <span>Proposta comercial · Pão do Jardim · 2026</span>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const ico={
+ web:'<path d="M3 5h18v12H3zM8 21h8M12 17v4"/>',
+ qr:'<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/>',
+ pin:'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+ cam:'<path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/>',
+ grid:'<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>',
+ db:'<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3 3 7 3s7-1.3 7-3"/>',
+ lock:'<rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>',
+ cloud:'<path d="M7 18a4 4 0 0 1-.5-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9z"/>'
+};
+const svg=k=>`<svg class="i" viewBox="0 0 24 24">${ico[k]}</svg>`;
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+$('today').textContent=new Date().toLocaleDateString('pt-BR');
+
+$('pillars').innerHTML=[
+ ['web','Site institucional','Presença própria na internet, com a cara da padaria e integração com WhatsApp, Instagram e Maps.','Grátis no pacote','com hospedagem inclusa','#site'],
+ ['qr','Comandas com o app Comandaí','Cardápio por QR Code na mesa, pedido direto no painel da cozinha e comanda automática.','R$ 497,00','/mês','#comandas'],
+ ['pin','Google Meu Negócio','Perfil otimizado no Google e no Maps para ser encontrada pelos clientes da região.','R$ 700,00','/mês','#google'],
+ ['cam','Instagram e vídeos','Planejamento, 12 Reels, 8 artes, stories diários e 4 gravações presenciais por mês.','R$ 2.500,00','/mês','#instagram']
+].map(([i,h,p,v,s,l])=>`<a class="pil rv" href="${l}"><span class="ic">${svg(i)}</span><h3>${h}</h3><p>${p}</p><div class="pr">${v} <small>${s}</small></div></a>`).join('');
+
+$('sitechips').innerHTML=['Página inicial profissional','História da padaria','Catálogo de produtos','Fotos e descrições','Endereço e mapa','Horários','WhatsApp','Instagram','Google Maps','Design responsivo','Pronto para o Google (SEO)'].map(x=>`<span>${x}</span>`).join('');
+$('secure').innerHTML=li(['Certificado SSL e conexão HTTPS','Hospedagem profissional','Boas práticas de desenvolvimento','Proteção de acessos administrativos','Manutenção técnica conforme contrato']);
+
+$('steps').innerHTML=[
+ ['QR Code na mesa','Cada mesa tem o seu. O cliente aponta a câmera e abre o cardápio.'],
+ ['Cardápio digital','Fotos, descrições, preços, categorias e opções.'],
+ ['Pedido','Escolhe itens e quantidades, adiciona observações e confirma.'],
+ ['Envio à cozinha','O pedido aparece na hora no painel, com mesa e horário.'],
+ ['Acompanhamento','Recebido, em preparação, pronto e entregue.'],
+ ['Comanda da mesa','Itens e valor acumulado até o fechamento da conta.']
+].map(([h,p],i)=>`<div class="step rv"><span class="n">${i+1}</span><h4>${h}</h4><p>${p}</p></div>`).join('');
+
+/* demo */
+const prods=[['Pão de queijo (6 un.)',9.9,'#e3b66c'],['Folhado de carne',8.5,'#c98a4b'],['Misto quente',12,'#d9a15a'],['Torta de maracujá',14,'#f0c95c'],['Cappuccino',9,'#7b4a2e'],['Suco de laranja',8,'#f5a524']];
+const qty=prods.map(()=>0);
+const ST=['Recebido','Em preparação','Pronto','Entregue'];
+let orders=[],seq=41,tabItems=0,tabSum=0;
+function renderMenu(){
+  $('dmenu').innerHTML=prods.map(([n,p,c],i)=>`<div class="prod"><i style="--c:${c}"></i><div><b>${n}</b><small>${brl(p)}</small></div>${qty[i]?`<div class="qty"><button class="m" data-i="${i}" data-d="-1" aria-label="Remover ${n}">−</button><b>${qty[i]}</b><button data-i="${i}" data-d="1" aria-label="Adicionar ${n}">+</button></div>`:`<button data-i="${i}" data-d="1" aria-label="Adicionar ${n}">+</button>`}</div>`).join('');
+  const t=qty.reduce((s,q,i)=>s+q*prods[i][1],0);
+  $('ctotal').textContent=brl(t);$('send').disabled=!t;
+}
+$('dmenu').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;qty[i]=Math.max(0,qty[i]+ +b.dataset.d);renderMenu()});
+function renderK(){
+  $('cols').innerHTML=ST.map((s,si)=>{const os=orders.filter(o=>o.s===si);return `<div class="col"><h5>${s}<i>${os.length}</i></h5>${os.map(o=>`<button class="ord" data-id="${o.id}"><b>#${o.id} · Mesa 07<small>${o.t}</small></b><ul>${o.items.map(([q,n])=>`<li>${q}× ${n}</li>`).join('')}</ul>${o.obs?`<em>Obs.: ${o.obs}</em>`:''}${si<3?`<span class="nx">Marcar como ${ST[si+1].toLowerCase()} →</span>`:''}</button>`).join('')}</div>`}).join('');
+  $('titems').textContent=tabItems;$('tsum').textContent=brl(tabSum);
+}
+$('cols').addEventListener('click',e=>{const b=e.target.closest('.ord');if(!b)return;const o=orders.find(x=>x.id==b.dataset.id);if(o&&o.s<3){o.s++;renderK()}});
+$('send').addEventListener('click',()=>{
+  const items=[];let sum=0,n=0;
+  qty.forEach((q,i)=>{if(q){items.push([q,prods[i][0]]);sum+=q*prods[i][1];n+=q;qty[i]=0}});
+  if(!items.length)return;
+  const obs=$('obs').value.trim().replace(/[<>&"]/g,'');$('obs').value='';
+  orders.push({id:++seq,items,obs,s:0,t:new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})});
+  tabItems+=n;tabSum+=sum;renderMenu();renderK();
+});
+orders.push({id:seq,items:[[2,'Cappuccino'],[1,'Torta de maracujá']],obs:'',s:1,t:new Date(Date.now()-6e5).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})});
+tabItems=3;tabSum=32;
+renderMenu();renderK();
+const tick=()=>$('clock').textContent='Atualizado às '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});tick();setInterval(tick,30000);
+
+$('perks').innerHTML=[['Alerta sonoro na cozinha','<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/>'],['Pedido já totalizado','<path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h4"/>'],['Sem comissão por pedido','<circle cx="12" cy="12" r="9"/><path d="M15 9h-4a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H9M12 6v2M12 16v2"/>'],['Pedidos também por link','<path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/>']].map(([t,p])=>`<div><svg class="i" viewBox="0 0 24 24">${p}</svg>${t}</div>`).join('');
+
+$('vs').innerHTML=[
+ ['Pedidos anotados no papel','Erros, letra ilegível e itens esquecidos.','Pedido digital pela mesa','Vai certo para a cozinha, com observações.'],
+ ['Cliente esperando o garçom','Demora para pedir nos horários de pico.','Cliente pede na hora pelo QR Code','A equipe foca em servir e atender bem.'],
+ ['Conta fechada na calculadora','Risco de cobrar errado ou esquecer itens.','Comanda calculada sozinha','Valor acumulado por mesa, em tempo real.'],
+ ['Sem dados das vendas','Difícil saber o que mais vende.','Relatórios e histórico','Decisões baseadas no que o cliente compra.'],
+ ['Pouco visível no Google','Quem procura padaria por perto não acha.','Perfil otimizado no Google e Maps','Mais gente encontrando e chegando até a porta.'],
+ ['Instagram parado ou improvisado','Postagens sem frequência e sem estratégia.','12 Reels, 8 artes e stories diários','Equipe gravando na padaria toda semana.'],
+ ['Sem site oficial','Informações espalhadas e desatualizadas.','Site próprio e profissional','Cardápio, horários, mapa e WhatsApp em um só lugar.']
+].map(([a,b,c,d])=>`<div class="vr"><div><span class="x">✕</span><div><b>${a}</b>${b}</div></div><div><span class="v">✓</span><div><b>${c}</b>${d}</div></div></div>`).join('');
+
+const calc=()=>{const tk=Math.max(0,+$('tk').value||0),mg=Math.max(0,+$('mg').value||0);const day=3697/30,pr=tk*mg/100;$('rDay').textContent=brl(day);$('rProfit').textContent=brl(pr);$('rCli').textContent=pr>0?Math.ceil(day/pr):'—'};
+$('tk').addEventListener('input',calc);$('mg').addEventListener('input',calc);calc();
+
+$('cmpk').innerHTML=[
+ ['Implantação','R$ 13.400,00','R$ 0,00','Economia de R$ 13.400,00'],
+ ['Primeiro mês','R$ 17.097,00','R$ 3.697,00','Economia de R$ 13.400,00 (78%)']
+].map(([h,m,v,e])=>`<div class="ck rv"><h4>${h}</h4><span class="mk">Mercado <s>${m}</s></span><span class="vr2">${v}</span><span class="sv">${e}</span></div>`).join('');
+$('bars').innerHTML=`<div class="bar"><div><span>Mercado</span><b>R$ 17.097,00</b></div><i style="--w:100%"></i></div><div class="bar us"><div><span>Varelli</span><b>R$ 3.697,00</b></div><i style="--w:${(3697/17097*100).toFixed(1)}%"></i></div><div class="save2"><b>R$ 13.400,00</b>a menos para começar, sem taxa de implantação, com o site e a hospedagem incluídos.</div>`;
+const cr=(a,m,v,c='')=>`<div class="ct-r ${c}"><span>${a}</span><span>${m}</span><span>${v}</span></div>`;
+$('cmpt').innerHTML=cr('Site profissional<small>implantação</small>','R$ 3.500,00','R$ 0,00','z')+cr('App de comandas Comandaí<small>implantação</small>','R$ 9.900,00','R$ 0,00','z')+cr('Comandaí (SaaS)<small>mensal</small>','R$ 497,00','R$ 497,00')+cr('Google Meu Negócio<small>mensal</small>','R$ 700,00','R$ 700,00')+cr('Instagram e vídeos<small>mensal</small>','R$ 2.500,00','R$ 2.500,00')+cr('Hospedagem do site<small>mensal</small>','não informado','Por conta da Varelli','z')+cr('Mensal total','R$ 3.697,00','R$ 3.697,00','t')+cr('Primeiro mês','R$ 17.097,00','R$ 3.697,00','t');
+
+$('three').innerHTML=[
+ ['grid','Painel administrativo','A área de gestão da padaria, para o dia a dia.',['Cadastro e edição de produtos','Alteração de preços e categorias','Ativar e desativar produtos','Gerenciamento de mesas','Consulta de pedidos e comandas','Histórico de pedidos','Usuários e permissões','Relatórios de vendas']],
+ ['db','Banco de dados estruturado','Diferente de um cardápio simples, tudo fica registrado e consultável.',['Produtos, preços e categorias','Identificação das mesas','Pedidos e itens de cada pedido','Status de preparação','Histórico de comandas','Usuários e permissões de acesso']],
+ ['lock','Segurança e SaaS','Plataforma online, sem instalar nada em cada aparelho.',['Conexão criptografada (HTTPS)','Login de usuários e senhas protegidas','Controle de permissões','Validação dos dados recebidos','Rotinas de backup','Hospedagem, manutenção e atualizações','Correção de falhas e suporte']]
+].map(([i,h,p,l])=>`<div class="box rv"><span class="ic">${svg(i)}</span><h3>${h}</h3><p>${p}</p><ul class="check">${li(l)}</ul></div>`).join('');
+
+$('glist').innerHTML=li(['Otimização completa do perfil comercial','Informações sempre atualizadas','Cadastro e organização de produtos','Publicação de novidades e ofertas','Atualização de fotografias','Acompanhamento das avaliações e orientação de respostas','Indicadores de desempenho']);
+
+$('nums').innerHTML=[['12','Reels por mês','Vídeos editados'],['8','Artes para o feed','Design profissional'],['30','Dias de stories','Presença diária'],['4','Visitas presenciais','Segundas ou sextas, com agendamento']].map(([n,h,p])=>`<div class="num rv"><b>${n}</b><span>${h}</span><p>${p}</p></div>`).join('');
+$('iglist').innerHTML=li(['Vídeos dos produtos','Bastidores e equipe','Novidades e lançamentos','Produtos e promoções','Conteúdo institucional','Datas comemorativas','Vídeos promocionais e comerciais']);
+const visits=[5,12,19,26],reels=[2,4,7,9,11,14,16,18,21,23,25,28];
+$('cal').innerHTML=['S','T','Q','Q','S','S','D'].map(d=>`<b>${d}</b>`).join('')+Array.from({length:28},(_,i)=>{const d=i+1;return `<span class="${visits.includes(d)?'v':reels.includes(d)?'r':''}">${d}</span>`}).join('');
+
+const row=(a,b,c='')=>`<div class="row ${c}"><span>${a}</span><b>${b}</b></div>`;
+$('packrows').innerHTML=row('App de comandas Comandaí (SaaS)','R$ 497,00')+row('Gestão do Google Meu Negócio','R$ 700,00')+row('Gestão do Instagram e produção audiovisual','R$ 2.500,00')+`<div class="row"><span>Desenvolvimento do site (bônus)</span><b><s>R$ 2.500,00</s><span class="free">R$ 0,00</span></b></div>`+`<div class="row"><span>Hospedagem e manutenção do site</span><b class="free">Por conta da Varelli</b></div>`;
+$('indrows').innerHTML=row('Desenvolvimento do site','R$ 2.500,00')+row('Hospedagem e manutenção do site','Por conta da Varelli')+row('App de comandas Comandaí (SaaS)','R$ 497,00/mês')+row('Gestão do Google Meu Negócio','R$ 700,00/mês')+row('Gestão do Instagram e vídeos','R$ 2.500,00/mês');
+
+$('commit').innerHTML=li(['Site institucional profissional','Cardápio com QR Code e comandas pelo app Comandaí','Pedidos direcionados à cozinha','Banco de dados e painel administrativo','Segurança e manutenção tecnológica','Gestão profissional do Google','Instagram com planejamento estratégico','Produção audiovisual presencial','Suporte e acompanhamento contínuos']);
+$('cond').innerHTML=li(['Início após aprovação da proposta e assinatura do contrato','Cronograma definido após o levantamento das necessidades','Funcionalidades detalhadas no escopo técnico','Integrações de pagamento, taxas e serviços de terceiros orçados à parte','O cliente fornece os acessos e informações necessários','Suporte, backup, propriedade dos dados e cancelamento formalizados em contrato','Site gratuito condicionado ao pacote completo','Anúncios independentes da mensalidade, definidos pelo contratante']);
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const links=[...document.querySelectorAll('#nav a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+links.forEach(a=>{const s=document.querySelector(a.hash);if(s)spy.observe(s)});
+}
+</script>
+</body>
+</html>
